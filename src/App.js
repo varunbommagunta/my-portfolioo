@@ -384,14 +384,14 @@ export default function App() {
           </div>
           <div style={{ display: "flex", gap: "20px" }}>
             {["GitHub", "LinkedIn", "Resume"].map(link => (
-              <a key={link} href="#" style={{
+              <button key={link} href="#" style={{
                 color: "#555", textDecoration: "none",
                 fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px",
                 transition: "color 0.2s",
               }}
                 onMouseOver={e => e.target.style.color = "#00FFB2"}
                 onMouseOut={e => e.target.style.color = "#555"}
-              >{link}</a>
+              >{link}</button>
             ))}
           </div>
         </nav>
